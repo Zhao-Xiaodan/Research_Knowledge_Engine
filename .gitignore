@@ -1,0 +1,23 @@
+# API keys and secrets
+.env
+
+# Auto-generated database IDs
+.notion_db_ids.json
+
+# LLM extraction cache
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Exports
+knowledge_export.json
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
